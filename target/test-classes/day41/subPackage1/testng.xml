@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MySuite">
+  <test thread-count="5" name="CheckAllAnnotationDemo2">
+    <classes>
+      <class name="day41.subPackage1.B1"/>
+      <class name="day41.subPackage1.C1"/>
+      <class name="day41.subPackage1.A1"/>
+    </classes>
+  </test> <!-- CheckAllAnnotation -->
+  
+  <test thread-count="5" name="CheckAllAnnotationDemo1">
+    <classes>
+      <class name="day41.subPackage1.B1"/>
+      <class name="day41.subPackage1.C1"/>
+      <class name="day41.subPackage1.A1"/>
+    </classes>
+  </test> <!-- CheckAllAnnotation -->
+</suite> <!-- MySuite -->
